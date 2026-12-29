@@ -14,5 +14,5 @@ A lightweight, Python-based voice assistant for Windows that runs smoothly in th
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/USERNAME/pip-voice-assistant.git](https://github.com/zarifjonovfirdavs021/pip-voice-assistant.git)
+   git clone [https://github.com/zarifjonovfirdavs021/pip-voice-assistant.git](https://github.com/zarifjonovfirdavs021/pip-voice-assistant.git)
    cd pip-voice-assistant
