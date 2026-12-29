@@ -1,0 +1,5 @@
+SpeechRecognition
+PyAudio
+comtypes
+psutil
+requests
