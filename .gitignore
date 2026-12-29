@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+pip_assistant.log
+.venv/
+venv/
